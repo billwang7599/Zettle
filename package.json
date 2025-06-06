@@ -1,0 +1,10 @@
+{
+    "name": "zettle",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently \"npm --prefix zettle-ui run dev\" \"npm --prefix zettle-api run dev\""
+    },
+    "devDependencies": {
+        "concurrently": "^9.1.2"
+    }
+}

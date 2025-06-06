@@ -1,0 +1,13 @@
+{
+    "dependencies": {
+        "fastify": "^5.3.3"
+    },
+    "devDependencies": {
+        "@types/node": "^22.15.30",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.8.3"
+    },
+    "scripts": {
+        "dev": "ts-node-dev --respawn server.ts"
+    }
+}
