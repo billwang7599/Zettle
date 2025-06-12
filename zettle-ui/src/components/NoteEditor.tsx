@@ -3,6 +3,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeHighlight from "rehype-highlight";
 import "highlight.js/styles/github.css";
+import { uploadMarkdown } from "@/services/markdownService";
 
 export default function NoteEditor() {
     const [markdown, setMarkdown] = useState(
@@ -10,6 +11,10 @@ export default function NoteEditor() {
     );
     const [editMode, setEditMode] = useState(true);
     const [title, setTitle] = useState("My Markdown Note");
+
+    const handleUpload = () => {
+        uploadMarkdown(title, markdown);
+    };
 
     return (
         <div className="p-4 max-w-3xl mx-auto">
@@ -49,6 +54,12 @@ export default function NoteEditor() {
                     </ReactMarkdown>
                 </div>
             )}
+            <button
+                onClick={handleUpload}
+                className="bg-green-500 text-white px-3 py-1 rounded"
+            >
+                Download
+            </button>
         </div>
     );
 }
