@@ -1,9 +1,7 @@
-# Zettle
-A Zettlekasten inpsired note taking application. We are using Vite + React for the frontend and Fastify (express.js-like library) for the backend.
+# Tauri + React + Typescript
 
-## Usage
-### Installation
-Run `npm install` in both `zettle-ui` and `zettle-api` to install all dependencies.
+This template should help get you started developing with Tauri, React and Typescript in Vite.
 
-### Development
-Run `npm run dev` to start the both the frontend and backend servers. We are using concurrently to run both at once. You can also run each server individually by running `cd zettle-ui && npm run dev` and `cd zettle-api && npm run dev` respectively.
+## Recommended IDE Setup
+
+- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
